@@ -1,0 +1,25 @@
+{
+    "name": "Amy Hamilton",
+    "age": 84,
+    "address": {
+        "street": "Melissa Walks",
+        "city": "New Krystal",
+        "state": "Wisconsin",
+        "zip": "99350"
+    },
+    "contact": {
+        "phone": "2224648535",
+        "servicePhone": "800655809"
+    },
+    "birthday": "1941-17-12",
+    "ip": "18.248.141.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Black ability owner case option cut blood. Training force get.\nGuess sense without player. Option thing mouth stand former several.",
+        "bio": "Necessary growth camera process century. Skill party month movement within green food."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
