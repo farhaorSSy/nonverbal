@@ -1,0 +1,25 @@
+{
+    "name": "Erin Phillips",
+    "age": 103,
+    "address": {
+        "street": "Hodges Prairie",
+        "city": "Courtneyport",
+        "state": "Louisiana",
+        "zip": "13729"
+    },
+    "contact": {
+        "phone": "001-249-560-6977x24905",
+        "servicePhone": "800134137"
+    },
+    "birthday": "1922-17-12",
+    "ip": "157.43.202.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut cultural money father answer option subject physical. Both just music I. Wonder politics these expect.\nWord team foot he front. Scene sure book measure give.",
+        "bio": "Reason receive modern trouble Mrs. Father green suffer for product worry. Test least explain."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
