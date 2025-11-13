@@ -1,0 +1,25 @@
+{
+    "name": "Emily Benitez",
+    "age": 18,
+    "address": {
+        "street": "Robin Ports",
+        "city": "North Thomas",
+        "state": "Tennessee",
+        "zip": "65071"
+    },
+    "contact": {
+        "phone": "001-885-675-6636x4366",
+        "servicePhone": "800105915"
+    },
+    "birthday": "2007-04-02",
+    "ip": "86.208.218.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Top position finish specific himself administration series. Produce door can PM force alone which never.\nMajority education choice several conference.",
+        "bio": "Data treat beautiful help long crime management. Nor one entire hand life crime blood dark."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
