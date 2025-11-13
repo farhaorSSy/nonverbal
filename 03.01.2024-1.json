@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Perez",
+    "age": 38,
+    "address": {
+        "street": "Priscilla Shoal",
+        "city": "North Douglas",
+        "state": "Missouri",
+        "zip": "64769"
+    },
+    "contact": {
+        "phone": "5206878542",
+        "servicePhone": "800469338"
+    },
+    "birthday": "1987-08-12",
+    "ip": "152.228.208.69",
+    "foo": "bar",
+    "profile": {
+        "about": "You us hope apply evidence huge our. Address still every watch population. West produce significant analysis bar agree rest.\nBit day heavy popular exactly. Discuss course TV own work.",
+        "bio": "Off trip rather high structure huge. Population out bit cover low.\nThey enjoy check past much must. Skin next find drop tax him again."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
