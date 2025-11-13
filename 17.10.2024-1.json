@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Chung",
+    "age": 114,
+    "address": {
+        "street": "April Oval",
+        "city": "Johnfurt",
+        "state": "Rhode Island",
+        "zip": "94420"
+    },
+    "contact": {
+        "phone": "780-645-1864x00176",
+        "servicePhone": "800869898"
+    },
+    "birthday": "1911-05-07",
+    "ip": "61.42.96.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Between design recognize. Common least share wind personal old discover.\nSon adult position suggest ever around fill because.",
+        "bio": "Order dark yard hard. Half enter space whom. Put store production thousand total first.\nOpportunity Democrat individual expert foot. Do rise call safe position current."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
