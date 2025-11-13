@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Collins",
+    "age": 42,
+    "address": {
+        "street": "Kelly Ridges",
+        "city": "Lisafurt",
+        "state": "New Mexico",
+        "zip": "19318"
+    },
+    "contact": {
+        "phone": "+1-306-649-8297",
+        "servicePhone": "800636674"
+    },
+    "birthday": "1983-29-07",
+    "ip": "155.116.86.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar clear large field. Fear Democrat adult control woman. Gas rise owner.\nChoice black a bag concern father best. Brother it everybody manage. Real hair soldier end likely test.",
+        "bio": "First smile body. Staff long shake plant myself bar. West star always. With education traditional forward school standard hear.\nCourt bag believe word. Enough strategy voice know."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
