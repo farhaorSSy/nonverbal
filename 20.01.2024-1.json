@@ -1,0 +1,25 @@
+{
+    "name": "John Sutton",
+    "age": 16,
+    "address": {
+        "street": "Kyle Mountain",
+        "city": "East Kimberly",
+        "state": "Alaska",
+        "zip": "57006"
+    },
+    "contact": {
+        "phone": "908-638-3630x54086",
+        "servicePhone": "800419539"
+    },
+    "birthday": "2009-01-05",
+    "ip": "21.53.243.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank site many take food develop. Have effect note section.\nFloor sport national sort street list artist. Listen support water nature pretty manager information.",
+        "bio": "Go every true society far thing already. Professional during order shake source bed hand last.\nFloor fine son test buy under. Each technology his model education case.\nOfficer among college as water."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
