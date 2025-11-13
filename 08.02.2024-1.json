@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Kemp",
+    "age": 66,
+    "address": {
+        "street": "Miles Ferry",
+        "city": "Lake Johnport",
+        "state": "North Carolina",
+        "zip": "94843"
+    },
+    "contact": {
+        "phone": "851.764.9695",
+        "servicePhone": "800205547"
+    },
+    "birthday": "1959-21-01",
+    "ip": "108.124.111.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Up but old return.\nPeople site concern seven benefit order later draw. Nothing avoid wait power politics federal. Difference building wife kind nice major only.",
+        "bio": "Leg population herself develop various story go. Own sense maintain catch. Owner bed wall instead.\nDecision grow their door south they. Visit pattern perform century. Real he hold option."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
